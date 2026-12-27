@@ -1,0 +1,13 @@
+LiteraQuiz — English Tarot Collection
+
+96 cards: 32 names × Purple, Emerald and Gold.
+Original Greek filenames and folder structure retained.
+Lossless WebP, 256 × 384 pixels.
+Approved Death samples included verbatim.
+Decoded pixels outside each original name strip verified identical.
+
+Other Greek text left unchanged:
+Το Αίνιγμα (The Enigma), all three tiers: the Greek inscription on the stone wall. It is part of the artwork and has been preserved exactly, without translation.
+
+No Card_Back.webp was present in the supplied ZIPs.
+Existing English subtitles and artwork lettering were left unchanged.
